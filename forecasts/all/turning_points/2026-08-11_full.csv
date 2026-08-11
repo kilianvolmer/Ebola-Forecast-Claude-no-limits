@@ -1,0 +1,81 @@
+forecast_date,anchor_date,days_from_anchor,country,metric,event,horizon,horizon_date,probability
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,cases,continued_trend,+1,2026-08-16,0.55
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,cases,any_substantial_change,+1,2026-08-16,0.45
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,cases,plateau,+1,2026-08-16,0.24
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,cases,peak_decline,+1,2026-08-16,0.07
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,cases,reacceleration,+1,2026-08-16,0.14
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,cases,continued_trend,+2,2026-08-23,0.49
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,cases,any_substantial_change,+2,2026-08-23,0.51
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,cases,plateau,+2,2026-08-23,0.25
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,cases,peak_decline,+2,2026-08-23,0.12
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,cases,reacceleration,+2,2026-08-23,0.14
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,cases,continued_trend,+3,2026-08-30,0.44
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,cases,any_substantial_change,+3,2026-08-30,0.56
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,cases,plateau,+3,2026-08-30,0.25
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,cases,peak_decline,+3,2026-08-30,0.18
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,cases,reacceleration,+3,2026-08-30,0.13
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,cases,continued_trend,+4,2026-09-06,0.39
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,cases,any_substantial_change,+4,2026-09-06,0.61
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,cases,plateau,+4,2026-09-06,0.24
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,cases,peak_decline,+4,2026-09-06,0.24
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,cases,reacceleration,+4,2026-09-06,0.13
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,deaths,continued_trend,+1,2026-08-16,0.64
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,deaths,any_substantial_change,+1,2026-08-16,0.36
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,deaths,plateau,+1,2026-08-16,0.20
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,deaths,peak_decline,+1,2026-08-16,0.05
+2026-08-11,2026-08-09,7,Democratic Republic of the Congo,deaths,reacceleration,+1,2026-08-16,0.11
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,deaths,continued_trend,+2,2026-08-23,0.57
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,deaths,any_substantial_change,+2,2026-08-23,0.43
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,deaths,plateau,+2,2026-08-23,0.22
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,deaths,peak_decline,+2,2026-08-23,0.09
+2026-08-11,2026-08-09,14,Democratic Republic of the Congo,deaths,reacceleration,+2,2026-08-23,0.12
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,deaths,continued_trend,+3,2026-08-30,0.51
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,deaths,any_substantial_change,+3,2026-08-30,0.49
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,deaths,plateau,+3,2026-08-30,0.23
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,deaths,peak_decline,+3,2026-08-30,0.15
+2026-08-11,2026-08-09,21,Democratic Republic of the Congo,deaths,reacceleration,+3,2026-08-30,0.11
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,deaths,continued_trend,+4,2026-09-06,0.46
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,deaths,any_substantial_change,+4,2026-09-06,0.54
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,deaths,plateau,+4,2026-09-06,0.23
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,deaths,peak_decline,+4,2026-09-06,0.20
+2026-08-11,2026-08-09,28,Democratic Republic of the Congo,deaths,reacceleration,+4,2026-09-06,0.11
+2026-08-11,2026-08-09,7,Uganda,cases,continued_trend,+1,2026-08-16,0.91
+2026-08-11,2026-08-09,7,Uganda,cases,any_substantial_change,+1,2026-08-16,0.09
+2026-08-11,2026-08-09,7,Uganda,cases,plateau,+1,2026-08-16,0.03
+2026-08-11,2026-08-09,7,Uganda,cases,peak_decline,+1,2026-08-16,0.01
+2026-08-11,2026-08-09,7,Uganda,cases,reacceleration,+1,2026-08-16,0.05
+2026-08-11,2026-08-09,14,Uganda,cases,continued_trend,+2,2026-08-23,0.90
+2026-08-11,2026-08-09,14,Uganda,cases,any_substantial_change,+2,2026-08-23,0.10
+2026-08-11,2026-08-09,14,Uganda,cases,plateau,+2,2026-08-23,0.03
+2026-08-11,2026-08-09,14,Uganda,cases,peak_decline,+2,2026-08-23,0.01
+2026-08-11,2026-08-09,14,Uganda,cases,reacceleration,+2,2026-08-23,0.06
+2026-08-11,2026-08-09,21,Uganda,cases,continued_trend,+3,2026-08-30,0.88
+2026-08-11,2026-08-09,21,Uganda,cases,any_substantial_change,+3,2026-08-30,0.12
+2026-08-11,2026-08-09,21,Uganda,cases,plateau,+3,2026-08-30,0.03
+2026-08-11,2026-08-09,21,Uganda,cases,peak_decline,+3,2026-08-30,0.01
+2026-08-11,2026-08-09,21,Uganda,cases,reacceleration,+3,2026-08-30,0.08
+2026-08-11,2026-08-09,28,Uganda,cases,continued_trend,+4,2026-09-06,0.86
+2026-08-11,2026-08-09,28,Uganda,cases,any_substantial_change,+4,2026-09-06,0.14
+2026-08-11,2026-08-09,28,Uganda,cases,plateau,+4,2026-09-06,0.04
+2026-08-11,2026-08-09,28,Uganda,cases,peak_decline,+4,2026-09-06,0.01
+2026-08-11,2026-08-09,28,Uganda,cases,reacceleration,+4,2026-09-06,0.09
+2026-08-11,2026-08-09,7,Uganda,deaths,continued_trend,+1,2026-08-16,0.94
+2026-08-11,2026-08-09,7,Uganda,deaths,any_substantial_change,+1,2026-08-16,0.06
+2026-08-11,2026-08-09,7,Uganda,deaths,plateau,+1,2026-08-16,0.02
+2026-08-11,2026-08-09,7,Uganda,deaths,peak_decline,+1,2026-08-16,0.01
+2026-08-11,2026-08-09,7,Uganda,deaths,reacceleration,+1,2026-08-16,0.03
+2026-08-11,2026-08-09,14,Uganda,deaths,continued_trend,+2,2026-08-23,0.93
+2026-08-11,2026-08-09,14,Uganda,deaths,any_substantial_change,+2,2026-08-23,0.07
+2026-08-11,2026-08-09,14,Uganda,deaths,plateau,+2,2026-08-23,0.02
+2026-08-11,2026-08-09,14,Uganda,deaths,peak_decline,+2,2026-08-23,0.01
+2026-08-11,2026-08-09,14,Uganda,deaths,reacceleration,+2,2026-08-23,0.04
+2026-08-11,2026-08-09,21,Uganda,deaths,continued_trend,+3,2026-08-30,0.92
+2026-08-11,2026-08-09,21,Uganda,deaths,any_substantial_change,+3,2026-08-30,0.08
+2026-08-11,2026-08-09,21,Uganda,deaths,plateau,+3,2026-08-30,0.02
+2026-08-11,2026-08-09,21,Uganda,deaths,peak_decline,+3,2026-08-30,0.01
+2026-08-11,2026-08-09,21,Uganda,deaths,reacceleration,+3,2026-08-30,0.05
+2026-08-11,2026-08-09,28,Uganda,deaths,continued_trend,+4,2026-09-06,0.91
+2026-08-11,2026-08-09,28,Uganda,deaths,any_substantial_change,+4,2026-09-06,0.09
+2026-08-11,2026-08-09,28,Uganda,deaths,plateau,+4,2026-09-06,0.03
+2026-08-11,2026-08-09,28,Uganda,deaths,peak_decline,+4,2026-09-06,0.01
+2026-08-11,2026-08-09,28,Uganda,deaths,reacceleration,+4,2026-09-06,0.05

@@ -8,8 +8,15 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-08-04** | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
+| **2026-08-11** | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
+| 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+† The 2026-08-11 anchor is the **only one in the series that is not an exact source match**. No
+publisher had released data past 7 Aug at run time (INSP SitRep N-085, 4,209 / 1,916, exactly
+sourced and ECDC-corroborated). Week 32 is observed Mon–Fri only (+407 / +209); the Sat–Sun
+increment is carried forward from week 31's own observed +128 / +86. Full derivation,
+sensitivity and the reason for not anchoring at 7 Aug are in §2 of the 2026-08-11 methods.
 
 ⚠ The 2026-07-28 anchor was later found to be the 25 Jul figure, not 26 Jul (true 26 Jul =
 3,262 / 1,437). It is deliberately left as published; see the corrections register in the

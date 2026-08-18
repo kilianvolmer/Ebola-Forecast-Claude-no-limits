@@ -8,15 +8,20 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-08-11** | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
+| **2026-08-18** | 2026-08-16 | [methods/2026-08-18.md](methods/2026-08-18.md) | DRC + Uganda | 5,044 / 2,387 ‡ |
+| 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
 
-† The 2026-08-11 anchor is the **only one in the series that is not an exact source match**. No
-publisher had released data past 7 Aug at run time (INSP SitRep N-085, 4,209 / 1,916, exactly
-sourced and ECDC-corroborated). Week 32 is observed Mon–Fri only (+407 / +209); the Sat–Sun
-increment is carried forward from week 31's own observed +128 / +86. Full derivation,
-sensitivity and the reason for not anchoring at 7 Aug are in §2 of the 2026-08-11 methods.
+‡ The 2026-08-18 anchor carries **one imputed day**. INSP SitRep N-093 gives 4,945 / 2,325 exactly at
+15 Aug (ECDC- and epiforecasts-corroborated); no publisher had released 16 Aug data at run time. Two
+independent imputations of the missing Sunday agree to within one case (+99 / +62). Derivation and
+sensitivity in §2.3 of the 2026-08-18 methods.
+
+† The 2026-08-11 anchor was a two-day carry-forward to 4,337 / 2,002. **It is now known to be wrong:**
+the true 9 Aug figure is 4,381 / 2,011 (INSP SitRep N-087, confirmed by WHO AFRO SitRep 13 and by
+DON615's week-32 total of 579 / 304) — 44 cases and 9 deaths low. It is deliberately left as
+published; see the corrections register in the 2026-08-18 methods.
 
 ⚠ The 2026-07-28 anchor was later found to be the 25 Jul figure, not 26 Jul (true 26 Jul =
 3,262 / 1,437). It is deliberately left as published; see the corrections register in the

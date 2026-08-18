@@ -1,0 +1,37 @@
+forecast_date,anchor_date,current_week_ending,country,metric,quantity,horizon,horizon_week_ending,median,lo50,hi50,lo90,hi90
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,unreported_this_week,0,2026-08-16,0.784,0.706,0.847,0.580,0.941
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,late_report_fraction,+1,2026-08-23,0.095,0.057,0.138,0.023,0.210
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,late_report_fraction,+2,2026-08-30,0.013,0.006,0.020,0.002,0.035
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,late_report_fraction,+3,2026-09-06,0.013,0.006,0.021,0.002,0.040
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,late_report_fraction,+4,2026-09-13,0.012,0.005,0.021,0.001,0.042
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,still_unreported_fraction,+1,2026-08-23,0.689,0.620,0.751,0.510,0.840
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,still_unreported_fraction,+2,2026-08-30,0.676,0.602,0.744,0.493,0.838
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,still_unreported_fraction,+3,2026-09-06,0.663,0.590,0.736,0.478,0.829
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,cases,still_unreported_fraction,+4,2026-09-13,0.652,0.573,0.730,0.463,0.827
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,unreported_this_week,0,2026-08-16,0.760,0.684,0.821,0.563,0.912
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,late_report_fraction,+1,2026-08-23,0.121,0.073,0.175,0.029,0.266
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,late_report_fraction,+2,2026-08-30,0.020,0.010,0.032,0.003,0.055
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,late_report_fraction,+3,2026-09-06,0.020,0.009,0.034,0.002,0.063
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,late_report_fraction,+4,2026-09-13,0.022,0.009,0.040,0.002,0.077
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,still_unreported_fraction,+1,2026-08-23,0.639,0.575,0.697,0.473,0.780
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,still_unreported_fraction,+2,2026-08-30,0.619,0.551,0.681,0.452,0.768
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,still_unreported_fraction,+3,2026-09-06,0.600,0.534,0.666,0.432,0.749
+2026-08-18,2026-08-16,2026-08-16,Democratic Republic of the Congo,deaths,still_unreported_fraction,+4,2026-09-13,0.578,0.508,0.647,0.410,0.734
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,unreported_this_week,0,2026-08-16,0.204,0.183,0.220,0.151,0.244
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,late_report_fraction,+1,2026-08-23,0.066,0.040,0.096,0.016,0.146
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,late_report_fraction,+2,2026-08-30,0.015,0.008,0.024,0.002,0.042
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,late_report_fraction,+3,2026-09-06,0.004,0.002,0.008,0.001,0.014
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,late_report_fraction,+4,2026-09-13,0.002,0.001,0.003,0.000,0.006
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,still_unreported_fraction,+1,2026-08-23,0.137,0.123,0.149,0.101,0.167
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,still_unreported_fraction,+2,2026-08-30,0.122,0.109,0.134,0.089,0.151
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,still_unreported_fraction,+3,2026-09-06,0.118,0.105,0.131,0.085,0.147
+2026-08-18,2026-08-16,2026-08-16,Uganda,cases,still_unreported_fraction,+4,2026-09-13,0.116,0.102,0.130,0.082,0.147
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,unreported_this_week,0,2026-08-16,0.142,0.127,0.153,0.105,0.170
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,late_report_fraction,+1,2026-08-23,0.048,0.029,0.070,0.012,0.106
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,late_report_fraction,+2,2026-08-30,0.011,0.006,0.018,0.002,0.031
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,late_report_fraction,+3,2026-09-06,0.003,0.001,0.005,0.000,0.009
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,late_report_fraction,+4,2026-09-13,0.002,0.001,0.003,0.000,0.006
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,still_unreported_fraction,+1,2026-08-23,0.094,0.084,0.102,0.069,0.114
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,still_unreported_fraction,+2,2026-08-30,0.083,0.073,0.091,0.060,0.102
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,still_unreported_fraction,+3,2026-09-06,0.080,0.071,0.089,0.057,0.100
+2026-08-18,2026-08-16,2026-08-16,Uganda,deaths,still_unreported_fraction,+4,2026-09-13,0.078,0.069,0.087,0.055,0.099

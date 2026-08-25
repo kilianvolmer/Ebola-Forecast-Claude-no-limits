@@ -1,0 +1,33 @@
+forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_date,median,lo50,hi50,lo90,hi90
+2026-08-25,2026-08-23,7,Democratic Republic of the Congo,cases,new,+1,2026-08-30,610,476,854,274,1434
+2026-08-25,2026-08-23,14,Democratic Republic of the Congo,cases,new,+2,2026-09-06,635,457,952,229,1746
+2026-08-25,2026-08-23,21,Democratic Republic of the Congo,cases,new,+3,2026-09-13,658,441,1053,197,2106
+2026-08-25,2026-08-23,28,Democratic Republic of the Congo,cases,new,+4,2026-09-20,678,420,1166,170,2509
+2026-08-25,2026-08-23,7,Democratic Republic of the Congo,cases,cumulative,+1,2026-08-30,6198,6064,6442,5862,7022
+2026-08-25,2026-08-23,14,Democratic Republic of the Congo,cases,cumulative,+2,2026-09-06,6833,6522,7381,6098,8700
+2026-08-25,2026-08-23,21,Democratic Republic of the Congo,cases,cumulative,+3,2026-09-13,7491,6958,8442,6292,10821
+2026-08-25,2026-08-23,28,Democratic Republic of the Congo,cases,cumulative,+4,2026-09-20,8169,7369,9666,6466,13331
+2026-08-25,2026-08-23,7,Democratic Republic of the Congo,deaths,new,+1,2026-08-30,332,259,465,149,780
+2026-08-25,2026-08-23,14,Democratic Republic of the Congo,deaths,new,+2,2026-09-06,340,245,510,122,935
+2026-08-25,2026-08-23,21,Democratic Republic of the Congo,deaths,new,+3,2026-09-13,345,231,552,104,1104
+2026-08-25,2026-08-23,28,Democratic Republic of the Congo,deaths,new,+4,2026-09-20,353,219,607,88,1306
+2026-08-25,2026-08-23,7,Democratic Republic of the Congo,deaths,cumulative,+1,2026-08-30,3026,2953,3159,2843,3474
+2026-08-25,2026-08-23,14,Democratic Republic of the Congo,deaths,cumulative,+2,2026-09-06,3366,3198,3662,2970,4374
+2026-08-25,2026-08-23,21,Democratic Republic of the Congo,deaths,cumulative,+3,2026-09-13,3711,3426,4220,3070,5491
+2026-08-25,2026-08-23,28,Democratic Republic of the Congo,deaths,cumulative,+4,2026-09-20,4064,3639,4859,3160,6804
+2026-08-25,2026-08-23,7,Uganda,cases,new,+1,2026-08-30,0,0,0,0,1
+2026-08-25,2026-08-23,14,Uganda,cases,new,+2,2026-09-06,0,0,0,0,1
+2026-08-25,2026-08-23,21,Uganda,cases,new,+3,2026-09-13,0,0,0,0,1
+2026-08-25,2026-08-23,28,Uganda,cases,new,+4,2026-09-20,0,0,0,0,2
+2026-08-25,2026-08-23,7,Uganda,cases,cumulative,+1,2026-08-30,20,20,20,20,21
+2026-08-25,2026-08-23,14,Uganda,cases,cumulative,+2,2026-09-06,20,20,20,20,21
+2026-08-25,2026-08-23,21,Uganda,cases,cumulative,+3,2026-09-13,20,20,20,20,22
+2026-08-25,2026-08-23,28,Uganda,cases,cumulative,+4,2026-09-20,20,20,20,20,23
+2026-08-25,2026-08-23,7,Uganda,deaths,new,+1,2026-08-30,0,0,0,0,1
+2026-08-25,2026-08-23,14,Uganda,deaths,new,+2,2026-09-06,0,0,0,0,1
+2026-08-25,2026-08-23,21,Uganda,deaths,new,+3,2026-09-13,0,0,0,0,1
+2026-08-25,2026-08-23,28,Uganda,deaths,new,+4,2026-09-20,0,0,0,0,1
+2026-08-25,2026-08-23,7,Uganda,deaths,cumulative,+1,2026-08-30,2,2,2,2,3
+2026-08-25,2026-08-23,14,Uganda,deaths,cumulative,+2,2026-09-06,2,2,2,2,3
+2026-08-25,2026-08-23,21,Uganda,deaths,cumulative,+3,2026-09-13,2,2,2,2,3
+2026-08-25,2026-08-23,28,Uganda,deaths,cumulative,+4,2026-09-20,2,2,2,2,3

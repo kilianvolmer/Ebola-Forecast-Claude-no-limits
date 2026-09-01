@@ -8,11 +8,30 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-08-25** | 2026-08-23 | [methods/2026-08-25.md](methods/2026-08-25.md) | DRC + Uganda ¶ | 5,588 / 2,694 § |
+| **2026-09-01** | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
+| 2026-08-25 | 2026-08-23 | [methods/2026-08-25.md](methods/2026-08-25.md) | DRC + Uganda ¶ | 5,588 / 2,694 § |
 | 2026-08-18 | 2026-08-16 | [methods/2026-08-18.md](methods/2026-08-18.md) | DRC + Uganda | 5,044 / 2,387 ‡ |
 | 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+★ **Uganda left the affected set this run, exactly as the 2026-08-25 run predicted.** WHO DON616
+(28 Aug), verbatim: *"As of 27 August, the 42-day enhanced monitoring period, as per international
+guidance, has been completed in both France and Uganda."* A joint WHO / Africa CDC statement of
+27 Aug declared the outbreak over and Africa CDC removed Uganda from its affected-countries list. The
+chain is **closed**, not "contained but not closed", so the spec's tie-breaker no longer applies.
+Consequences, both mechanical: **Uganda enters the neighbour set** (at the top, on structural
+connectivity — 15 prior importations, Ituri border, Kampala at 10% of long-distance destinations in
+IOM DTM week-34 flow monitoring), and **Kenya leaves it**, having no DRC land border. The
+`source_countries` string changes in every spread row. See §2 of the 2026-09-01 methods.
+
+✔ The 2026-09-01 anchor carries **no imputed day** — the first such run in three. All eight days
+23–30 Aug are read from primary INSP SitReps N-0101…N-0108 and every daily delta reconciles exactly
+against that SitRep's own stated 24-hour count, for cases and deaths, nationally and in all six
+provinces. **Zero silent retrospective additions.** Cross-checked at four independent cut-offs (WHO
+AFRO SitRep 15 at 23 Aug; WHO DON616 and ECDC CDTR wk35 at 26 Aug; ECDC's live page at 28 Aug). This
+also **corrects the previous anchor**: the true 23 Aug figure is 5,584 / 2,680, so the imputation was
+4 cases and 14 deaths high and week 34 was 563 / 302, not 565 / 316.
 
 ¶ **Uganda's inclusion expires 27 August 2026**, when WHO's 42-day enhanced monitoring period closes
 (RRA v4, 20 Aug). That date falls inside this run's +1 horizon window but after its `anchor_date`, so
@@ -48,20 +67,30 @@ published; see the corrections register in the 2026-08-18 methods.
 ## Track record — DRC weekly-new confirmed cases
 
 Every run's forecast for a week, scored once that week is observed. De-contaminated realised values;
-the week-33 figure is the corrected 640, not the 663 the 2026-08-18 run acted on.
+the week-33 figure is the corrected 640, not the 663 the 2026-08-18 run acted on, and the week-34
+figure is the corrected 563, not the 565 the 2026-08-25 run computed from an imputed Sunday.
 
-| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run |
-|---|---|---|---|---|---|
-| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — |
-| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — |
-| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — |
-| 2026-08-23 (wk34) | 565 | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) |
+| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run | 08-25 run |
+|---|---|---|---|---|---|---|
+| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — | — |
+| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — | — |
+| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — | — |
+| 2026-08-23 (wk34) | **563** | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) | — |
+| 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) |
 
-At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.78×. All four inside their 50% bands, but the
-**direction** has been called wrong three times out of five runs. The best-performing forecast in the
-series to date is the 2026-08-11 plateau call — which the 2026-08-18 run retracted, wrongly, partly on
-an imputed data point that later proved 23 cases too high. Full analysis in §0 and §9 of the
-2026-08-25 methods.
+At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, **0.85×** realised/forecast — a
+**geometric-mean bias of 0.902**, i.e. a ~10% systematic **over**-prediction. All five landed inside
+their 50% bands, but the **direction** has been called wrong three times out of five. The
+best-performing forecast in the series remains the 2026-08-11 plateau call — which the 2026-08-18 run
+retracted, wrongly, partly on an imputed data point that later proved 23 cases too high.
+
+**Where the series now stands: two consecutive weekly declines, 640 → 563 → 516, with deaths falling
+faster than cases (367 → 302 → 270).** That last clause is what separates a real turn from an
+ascertainment artefact — WHO's own caution on the point requires cases to fall *without* deaths
+falling, and nationally that condition is not met. The 2026-09-01 run reads this as a genuine but
+**decelerating** decline, driven entirely by a subcritical Ituri (own weekly factor ~0.845, Rt 0.91)
+and partly offset by a fast-growing periphery (Nord-Kivu +32.5%, Haut-Uélé +122.2% on the 21-day
+comparison). Full analysis in §0 and §4 of the 2026-09-01 methods.
 
 ## Deliverables
 

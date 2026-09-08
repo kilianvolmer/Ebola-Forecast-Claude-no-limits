@@ -8,12 +8,24 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-09-01** | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
+| **2026-09-08** | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
+| 2026-09-01 | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
 | 2026-08-25 | 2026-08-23 | [methods/2026-08-25.md](methods/2026-08-25.md) | DRC + Uganda ¶ | 5,588 / 2,694 § |
 | 2026-08-18 | 2026-08-16 | [methods/2026-08-18.md](methods/2026-08-18.md) | DRC + Uganda | 5,044 / 2,387 ‡ |
 | 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+✔✔ The 2026-09-08 anchor also carries **no imputed day**, and it is the most heavily cross-validated
+of the series: all seven days 31 Aug – 6 Sep are read from primary INSP SitReps N-0109…N-0115, every
+daily delta reconciles exactly against that SitRep's own stated 24-hour count for both metrics and in
+all six provinces, and four independent publisher cut-offs match the corresponding INSP day exactly
+(ECDC CDTR wk36 at 2 Sep; Africa CDC Briefs 108 and 109 at 3 and 4 Sep; ECDC's live page at 5 Sep,
+whose provincial table replicates INSP digit for digit). **Nothing needed correcting from the
+previous run** — the first time in the series — since WHO AFRO SitRep 16 independently re-confirms
+6,100 / 2,950 and 516 / 270 for week 35.
+**⚠️ New numbering trap:** from 5 September the INSP post title drifts one day ahead of the reporting
+date, so the 6 Sep anchor is in **N-0115, not N-0114**. Key on the PDF's own `Date de rapportage`.
 
 ★ **Uganda left the affected set this run, exactly as the 2026-08-25 run predicted.** WHO DON616
 (28 Aug), verbatim: *"As of 27 August, the 42-day enhanced monitoring period, as per international
@@ -70,27 +82,36 @@ Every run's forecast for a week, scored once that week is observed. De-contamina
 the week-33 figure is the corrected 640, not the 663 the 2026-08-18 run acted on, and the week-34
 figure is the corrected 563, not the 565 the 2026-08-25 run computed from an imputed Sunday.
 
-| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run | 08-25 run |
-|---|---|---|---|---|---|---|
-| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — | — |
-| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — | — |
-| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — | — |
-| 2026-08-23 (wk34) | **563** | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) | — |
-| 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) |
+| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run | 08-25 run | 09-01 run |
+|---|---|---|---|---|---|---|---|
+| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — | — | — |
+| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — | — | — |
+| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — | — | — |
+| 2026-08-23 (wk34) | **563** | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) | — | — |
+| 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) | — |
+| 2026-09-06 (wk36) | **586** | — | — | — | — | — | **498** (+1) |
 
-At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, **0.85×** realised/forecast — a
-**geometric-mean bias of 0.902**, i.e. a ~10% systematic **over**-prediction. All five landed inside
-their 50% bands, but the **direction** has been called wrong three times out of five. The
-best-performing forecast in the series remains the 2026-08-11 plateau call — which the 2026-08-18 run
-retracted, wrongly, partly on an imputed data point that later proved 23 cases too high.
+At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, 0.85×, **1.18×** realised/forecast — a
+**geometric-mean bias of 0.943** (deaths 0.930). The ~10% over-prediction recorded through week 35
+has largely unwound. All six landed inside their 50% bands, but the **direction** has now been called
+wrong **four times out of six**. The best-performing forecast in the series remains the 2026-08-11
+plateau call — which the 2026-08-18 run retracted, wrongly, partly on an imputed data point that
+later proved 23 cases too high.
 
-**Where the series now stands: two consecutive weekly declines, 640 → 563 → 516, with deaths falling
-faster than cases (367 → 302 → 270).** That last clause is what separates a real turn from an
-ascertainment artefact — WHO's own caution on the point requires cases to fall *without* deaths
-falling, and nationally that condition is not met. The 2026-09-01 run reads this as a genuine but
-**decelerating** decline, driven entirely by a subcritical Ituri (own weekly factor ~0.845, Rt 0.91)
-and partly offset by a fast-growing periphery (Nord-Kivu +32.5%, Haut-Uélé +122.2% on the 21-day
-comparison). Full analysis in §0 and §4 of the 2026-09-01 methods.
+**Interval calibration across all 28 resolved forecast/outcome pairs:** the 90% bands contained the
+outcome **28/28 = 100%** (nominal 90%) and the 50% bands **19/28 = 67.9%** (nominal 50%). Both are
+too wide, the 90% band by a wide margin, which is why the 2026-09-08 run tightens `+1` from ×0.50–2.20
+to ×0.65–1.62.
+
+**Where the series now stands: a plateau.** The 2026-09-01 run read 640 → 563 → 516 as a genuine but
+decelerating decline; **week 36 came in at 586 and the decline did not continue.** The seven most
+recent weekly-new values — 567, 540, 579, 640, 563, 516, 586 — have a mean of 570, a coefficient of
+variation of 0.068 and a compound drift of 1.0055/week. **The no-net-change null has now beaten every
+directional call this series has made.** The 2026-09-08 run therefore forecasts the plateau and puts
+its uncertainty in the intervals rather than the median. Underneath the flat aggregate, two
+structural findings: **growth has relocated from Ituri (weekly factor 0.967, share 82.3% → 80.2%) to
+Nord-Kivu (1.880, CFR 65.5%, beds 100–129% occupied every day)**, and **detection effort collapsed
+~50% in the same week that cases rose 13.6%**. Full analysis in §0 and §4 of the 2026-09-08 methods.
 
 ## Deliverables
 

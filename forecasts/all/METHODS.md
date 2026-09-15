@@ -8,13 +8,33 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-09-08** | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
+| **2026-09-15** | 2026-09-13 | [methods/2026-09-15.md](methods/2026-09-15.md) | DRC only ✦ | 7,274 / 3,520 ⌛ |
+| 2026-09-08 | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
 | 2026-09-01 | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
 | 2026-08-25 | 2026-08-23 | [methods/2026-08-25.md](methods/2026-08-25.md) | DRC + Uganda ¶ | 5,588 / 2,694 § |
 | 2026-08-18 | 2026-08-16 | [methods/2026-08-18.md](methods/2026-08-18.md) | DRC + Uganda | 5,044 / 2,387 ‡ |
 | 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+⌛ **The 2026-09-15 anchor carries one imputed day** — the first since 2026-08-25. INSP SitRep N-0122
+(Sunday 13 Sep) does not exist; verified via the WordPress media API, the posts API, 404-probes of the
+filename pattern, and independently re-checked. No international publisher has 13 Sep data either. Mon 7 –
+Sat 12 Sep are primary-sourced (N-0116…N-0121, +514 / +249, every delta reconciling to its own stated 24h
+count). **Sunday is imputed from a measured day-of-week profile** — across three fully-observed weeks
+Sunday runs *below* 1/7 for cases (mean week/(Mon–Sat) ratio 1.1446) and *above* it for deaths (1.1798),
+giving 74 / 45 and a week-37 total of **588 / 294**. Independently corroborated: epiforecasts build 1739
+(data cut 10 Sep) interpolates to **~7,293 / ~3,531** at 13 Sep, i.e. this anchor is 0.26% / 0.31% below it.
+**⚠️ Two of the 2026-09-08 run's arguments are retracted this run** — the "detection effort collapsed ~50%"
+finding was a Monday-vs-Sunday artefact (wk36 averaged 1,961 alerts/day, wk37 1,957), and the
+inflated-CFR underreporting argument is downgraded because WHO DON617 gives the historical BDBV benchmark
+as **30% (2007) and 50% (2012)**, putting 48.3% *inside* the range. See §1 of the 2026-09-15 methods.
+
+✦ A **seventh province, Sud-Ubangi** (ZS Bulu, 10 Sep), ~1,200 km west of the epicentre on the Ubangi river
+border with the Republic of the Congo — one case, a death, confirmed post-mortem, in a man who left
+Sud-Kivu on 10 July. It does not change the affected-country set but it moves the spillover geography, and
+the health-zone denominator changed 151 → 167 with it (affected zones 61/151 = 40.4% → 62/167 = 37.1%: the
+percentage fell while the numerator rose).
 
 ✔✔ The 2026-09-08 anchor also carries **no imputed day**, and it is the most heavily cross-validated
 of the series: all seven days 31 Aug – 6 Sep are read from primary INSP SitReps N-0109…N-0115, every
@@ -82,36 +102,38 @@ Every run's forecast for a week, scored once that week is observed. De-contamina
 the week-33 figure is the corrected 640, not the 663 the 2026-08-18 run acted on, and the week-34
 figure is the corrected 563, not the 565 the 2026-08-25 run computed from an imputed Sunday.
 
-| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run | 08-25 run | 09-01 run |
-|---|---|---|---|---|---|---|---|
-| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — | — | — |
-| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — | — | — |
-| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — | — | — |
-| 2026-08-23 (wk34) | **563** | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) | — | — |
-| 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) | — |
-| 2026-09-06 (wk36) | **586** | — | — | — | — | — | **498** (+1) |
+| Target week ending | Realised | 07-28 run | 08-04 run | 08-11 run | 08-18 run | 08-25 run | 09-01 run | 09-08 run |
+|---|---|---|---|---|---|---|---|---|
+| 2026-08-02 (wk31) | 540 | **770** (+1) | — | — | — | — | — | — |
+| 2026-08-09 (wk32) | 579 | 900 (+2) | **535** (+1) | — | — | — | — | — |
+| 2026-08-16 (wk33) | 640 | 1000 (+3) | 505 (+2) | **530** (+1) | — | — | — | — |
+| 2026-08-23 (wk34) | **563** | 1060 (+4) | 475 (+3) | 518 (+2) | **729** (+1) | — | — | — |
+| 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) | — | — |
+| 2026-09-06 (wk36) | **586** | — | — | — | — | — | **498** (+1) | — |
+| 2026-09-13 (wk37) | **588** ⌛ | — | — | — | — | — | — | **594** (+1) |
 
-At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, 0.85×, **1.18×** realised/forecast — a
-**geometric-mean bias of 0.943** (deaths 0.930). The ~10% over-prediction recorded through week 35
-has largely unwound. All six landed inside their 50% bands, but the **direction** has now been called
-wrong **four times out of six**. The best-performing forecast in the series remains the 2026-08-11
-plateau call — which the 2026-08-18 run retracted, wrongly, partly on an imputed data point that
-later proved 23 cases too high.
+At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, 0.85×, 1.18×, **0.99×** realised/forecast —
+a **geometric-mean bias of 0.950** (log-sd 0.212). **The 2026-09-08 run is the best `+1` the series has
+produced, on both metrics at once** — 588 against 594 on cases and 294 against 294 on deaths. All seven
+landed inside their 50% bands, and the **direction** has been called wrong **four times out of seven** —
+but **the two runs that declined to call a direction are the two most accurate**. That is the single most
+useful fact in this table.
 
-**Interval calibration across all 28 resolved forecast/outcome pairs:** the 90% bands contained the
-outcome **28/28 = 100%** (nominal 90%) and the 50% bands **19/28 = 67.9%** (nominal 50%). Both are
-too wide, the 90% band by a wide margin, which is why the 2026-09-08 run tightens `+1` from ×0.50–2.20
-to ×0.65–1.62.
+**Interval calibration across all 32 resolved forecast/outcome pairs:** the 90% bands contained the
+outcome **32/32 = 100%** (nominal 90%) and the 50% bands **23/32 = 71.9%** (nominal 50%). Both remain
+too wide, which is why the 2026-09-15 run tightens `+1` further, from ×0.65–1.62 to **×0.70–1.52** — the
+empirical forecast-error width, deliberately *not* the much tighter fitted random-walk width (×0.85–1.17),
+because this run's anchor carries an imputed Sunday.
 
-**Where the series now stands: a plateau.** The 2026-09-01 run read 640 → 563 → 516 as a genuine but
-decelerating decline; **week 36 came in at 586 and the decline did not continue.** The seven most
-recent weekly-new values — 567, 540, 579, 640, 563, 516, 586 — have a mean of 570, a coefficient of
-variation of 0.068 and a compound drift of 1.0055/week. **The no-net-change null has now beaten every
-directional call this series has made.** The 2026-09-08 run therefore forecasts the plateau and puts
-its uncertainty in the intervals rather than the median. Underneath the flat aggregate, two
-structural findings: **growth has relocated from Ituri (weekly factor 0.967, share 82.3% → 80.2%) to
-Nord-Kivu (1.880, CFR 65.5%, beds 100–129% occupied every day)**, and **detection effort collapsed
-~50% in the same week that cases rose 13.6%**. Full analysis in §0 and §4 of the 2026-09-08 methods.
+**Where the series now stands: the plateau held, and the plateau call was vindicated.** The eight most
+recent weekly-new values — 567, 540, 579, 640, 563, 516, 586, **588** — have a mean of 572.4, a
+coefficient of variation of **0.060** and a compound drift of 1.0052/week; week 37's step of **1.003** is
+the flattest in the series. Underneath the flat aggregate, **the Ituri → Nord-Kivu relocation continues
+but Nord-Kivu is decelerating**: Ituri's weekly factor has *steepened* downward to 0.820 (share 80.2% →
+78.0%) while Nord-Kivu's has fallen 1.880 → **1.297** — still >1, and still at 61.9% provincial CFR with
+130–150% bed occupancy and zero free beds in Butembo and Katwa. epiforecasts' national **Rt has crossed 1**
+(0.969 → **1.012**, P(Rt>1) ≈ 0.55) with a **sign-indeterminate doubling time** — the arithmetic signature
+of a plateau. Full analysis in §0, §1 and §5 of the 2026-09-15 methods.
 
 ## Deliverables
 

@@ -8,7 +8,8 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-09-15** | 2026-09-13 | [methods/2026-09-15.md](methods/2026-09-15.md) | DRC only ✦ | 7,274 / 3,520 ⌛ |
+| **2026-09-22** | 2026-09-20 | [methods/2026-09-22.md](methods/2026-09-22.md) | DRC only | 7,727 / 3,730 ⏳ |
+| 2026-09-15 | 2026-09-13 | [methods/2026-09-15.md](methods/2026-09-15.md) | DRC only ✦ | ~~7,274 / 3,520~~ → **7,258 / 3,510** ⌛ |
 | 2026-09-08 | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
 | 2026-09-01 | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
 | 2026-08-25 | 2026-08-23 | [methods/2026-08-25.md](methods/2026-08-25.md) | DRC + Uganda ¶ | 5,588 / 2,694 § |
@@ -16,6 +17,39 @@ reasoning, the limitations, and a corrections register against the previous run.
 | 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+⏳ **The 2026-09-22 anchor carries one imputed day**, and for the same reason as last week: INSP SitRep
+N-0129 (Sunday 20 Sep) does not exist — verified via the WordPress media API and 404-probes of the filename
+pattern. Mon 14 – Sat 19 Sep are primary-sourced (N-0123…N-0128, +414 / +189, every delta reconciling to its
+own stated 24h count). Sunday is imputed from a **four-week** day-of-week profile, shaded ~0.3% below the
+mean because the method has now overshot twice running, giving 55 / 31 and a week-38 total of **469 / 220**.
+**The anchor is independently confirmed to the digit at 19 Sep**: ECDC's live page (21 Sep 14:35) gives
+7,672 / 3,699 and a seven-province table matching INSP digit for digit on both metrics.
+
+🔴 **Week 38 ends the eight-week plateau.** 469 cases is 9.1% below the previous eight-week *minimum* of 516.
+The Mon–Sat like-for-like comparison — immune to the Sunday imputation at either end — is 514 → 414 (×0.806).
+**The decisive evidence is not the count:** Nord-Kivu's test positivity more than halved (>30% → 13.0%) on a
+*held* sample volume of ~155/day, while alerts and validated suspects rose ~22%. An artefact that suppresses
+counts also suppresses alerts and *raises* positivity; this data does the opposite on both. But the decline
+is **entirely Nord-Kivu** (×0.526 on six days) — **Ituri, at 61.5% of the epidemic, is flat** (×1.016) with
+*rising* positivity on *falling* test volume, so the central path declines only gently. See §0 of the
+2026-09-22 methods.
+
+⌛ **The 2026-09-15 imputed Sunday is now resolved, and it overshot.** SitRep N-0122 (13 Sep) was uploaded
+2026-09-15T07:35:06Z, hours after that run, and states 58 / 35 against the imputed 74 / 45 — so the true
+week-37 anchor is **7,258 / 3,510** and week 37 was **572 / 284**, not 588 / 294. The error was +2.8% on cases
+and +3.5% on deaths, the **second consecutive overshoot** of the day-of-week method.
+**WHO AFRO Weekly External Situation Report 18 ("Data as of 13 September 2026") independently confirms
+7,258 / 3,510 and a weekly-new of 572 / 284 exactly.** The 2026-09-15 run's +1 therefore scores 597 vs 572
+= 0.958 on cases — but its +1 against *week 38* missed low-side by 21%, the classic cost of holding a
+no-change null into the week the regime changes.
+**⚠️ Three source-level corrections this run:** the Uganda end-date "four-way split" largely dissolves
+(28 Jul is Uganda's *own* self-declaration; 27 Aug is the WHO date; ECDC's 25 Aug is contradicted by its own
+body text — and the prior attribution of 28 Jul to Africa CDC was wrong); the **IHR EC's second meeting was
+18 August**, not 24 August (24 Aug is when its recommendations were *issued*); and the Africa CDC
+**"detecting just 30 to 40%" figure could not be verified** — the highest published Africa CDC Bundibugyo
+situation report is Issue No. 88 (13 Aug 2026), and probes of issues 112–121 all 404. See §1 of the
+2026-09-22 methods.
 
 ⌛ **The 2026-09-15 anchor carries one imputed day** — the first since 2026-08-25. INSP SitRep N-0122
 (Sunday 13 Sep) does not exist; verified via the WordPress media API, the posts API, 404-probes of the

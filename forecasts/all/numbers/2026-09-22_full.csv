@@ -1,0 +1,17 @@
+forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_date,median,lo50,hi50,lo90,hi90
+2026-09-22,2026-09-20,7,Democratic Republic of the Congo,cases,new,+1,2026-09-27,455,396,523,309,682
+2026-09-22,2026-09-20,14,Democratic Republic of the Congo,cases,new,+2,2026-10-04,443,363,540,257,775
+2026-09-22,2026-09-20,21,Democratic Republic of the Congo,cases,new,+3,2026-10-11,434,339,560,217,859
+2026-09-22,2026-09-20,28,Democratic Republic of the Congo,cases,new,+4,2026-10-18,427,320,576,188,931
+2026-09-22,2026-09-20,7,Democratic Republic of the Congo,cases,cumulative,+1,2026-09-27,8182,8123,8250,8036,8409
+2026-09-22,2026-09-20,14,Democratic Republic of the Congo,cases,cumulative,+2,2026-10-04,8625,8486,8796,8284,9200
+2026-09-22,2026-09-20,21,Democratic Republic of the Congo,cases,cumulative,+3,2026-10-11,9059,8819,9379,8486,10125
+2026-09-22,2026-09-20,28,Democratic Republic of the Congo,cases,cumulative,+4,2026-10-18,9486,9134,9979,8659,11104
+2026-09-22,2026-09-20,7,Democratic Republic of the Congo,deaths,new,+1,2026-09-27,218,190,251,148,327
+2026-09-22,2026-09-20,14,Democratic Republic of the Congo,deaths,new,+2,2026-10-04,209,171,255,121,366
+2026-09-22,2026-09-20,21,Democratic Republic of the Congo,deaths,new,+3,2026-10-11,202,158,261,101,400
+2026-09-22,2026-09-20,28,Democratic Republic of the Congo,deaths,new,+4,2026-10-18,197,148,266,87,429
+2026-09-22,2026-09-20,7,Democratic Republic of the Congo,deaths,cumulative,+1,2026-09-27,3948,3920,3981,3878,4057
+2026-09-22,2026-09-20,14,Democratic Republic of the Congo,deaths,cumulative,+2,2026-10-04,4157,4091,4238,3995,4430
+2026-09-22,2026-09-20,21,Democratic Republic of the Congo,deaths,cumulative,+3,2026-10-11,4359,4246,4510,4089,4862
+2026-09-22,2026-09-20,28,Democratic Republic of the Congo,deaths,cumulative,+4,2026-10-18,4556,4391,4787,4168,5316

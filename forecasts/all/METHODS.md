@@ -8,7 +8,8 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-09-22** | 2026-09-20 | [methods/2026-09-22.md](methods/2026-09-22.md) | DRC only | 7,727 / 3,730 ⏳ |
+| **2026-09-29** | 2026-09-27 | [`reasoning/2026-09-29_all-forecast-full.md`](../../reasoning/2026-09-29_all-forecast-full.md) | DRC only | 8,113 / 3,930 ⏳ |
+| 2026-09-22 | 2026-09-20 | [methods/2026-09-22.md](methods/2026-09-22.md) | DRC only | 7,727 / 3,730 ⏳ |
 | 2026-09-15 | 2026-09-13 | [methods/2026-09-15.md](methods/2026-09-15.md) | DRC only ✦ | ~~7,274 / 3,520~~ → **7,258 / 3,510** ⌛ |
 | 2026-09-08 | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
 | 2026-09-01 | 2026-08-30 | [methods/2026-09-01.md](methods/2026-09-01.md) | **DRC only** ★ | 6,100 / 2,950 ✔ |
@@ -17,6 +18,43 @@ reasoning, the limitations, and a corrections register against the previous run.
 | 2026-08-11 | 2026-08-09 | [methods/2026-08-11.md](methods/2026-08-11.md) | DRC + Uganda | 4,337 / 2,002 † |
 | 2026-08-04 | 2026-08-02 | [methods/2026-08-04.md](methods/2026-08-04.md) | DRC + Uganda | 3,802 / 1,707 |
 | 2026-07-28 | 2026-07-26 | [methods/2026-07-28.md](methods/2026-07-28.md) | DRC + Uganda | 3,200 / 1,405 ⚠ |
+
+🆕 **The 2026-09-29 run has a different shape from the nine before it, in three ways.**
+(1) It emits the task specification's **nineteen** quantile columns (`lo90 … median … hi90`) instead of five,
+so it is built and checked by `reasoning/code/run_2026_09_29.py` and `reasoning/code/validate_2026_09_29.py`
+rather than by `scripts/build_forecasts.py`; the nine earlier runs are untouched and
+`scripts/validate_forecasts.py` still passes on all of them. (2) All five deliverables come from **one
+200,000-path Monte-Carlo simulation** (`reasoning/code/bdbv_model.py`, pure stdlib, seed 20260929): the
+turning-point regimes are the Numbers distribution re-read path by path, and the spillover hazards run on
+the same simulated case paths, so `ANY_NEIGHBOUR` carries a real dependence structure instead of an
+independence product. (3) `country` is `DRC` rather than the full country name, per the specification.
+
+⏳ **The 2026-09-29 anchor carries one imputed day** — Sunday 27 Sep, INSP SitRep N°136, not published as of
+the forecast date (verified via the WordPress media and posts APIs and nine 404-probes; the newest content of
+any kind on insp.cd is 2026-09-28T09:21). This is the **third consecutive Sunday gap**. Mon 21 – Sat 26 Sep are
+primary-sourced from N°0130–N°0135 (+334 / +169) with **zero silent retrospective additions** on any day, in any
+province. Sunday is imputed from a **five-week** day-of-week profile (1.13878 cases / 1.17092 deaths), giving
+46 / 29 and a week-39 total of **380 / 198**. The anchor's base is independently confirmed to the digit:
+**ECDC's live page (28 Sep 17:05) gives 8,067 / 3,901 at 26 Sep with a seven-province table matching INSP
+exactly**, and the main session re-read INSP N°0135 and N°0129 directly from the primary PDFs.
+
+🟢 **Week 39 is the second consecutive ×0.80 week, and the decline has broadened from one province to two.**
+Ituri ×0.823 and Nord-Kivu ×0.778 in the same week, where last week Ituri was flat; test positivity fell in
+**both** major provinces on **rising** sample volume (Ituri 23.1% → 15.4% on +23%/day; Nord-Kivu 13.0% → 9.8%
+on +8%); and **no new health zone was affected anywhere in the country for seven consecutive days**. Against
+it: the last observed day is the week's highest (78 cases, Ituri 57) on a **Mandima cluster that went 9 → 25**,
+contact follow-up fell to a series-low **74.7%**, and the published model (epiforecasts `results-2536`, 25 Sep
+cut) puts the decline at only ×0.95/week with **P(R_T > 1) = 0.27**.
+
+⚠️ **Nine corrections to earlier runs are recorded in §8.2 of the 2026-09-29 reasoning file**, including:
+week 38 is **475 / 222**, not 469 / 220 (confirmed by WHO AFRO SitRep 19's own 7-day figures); the September
+"newly affected health zones" list was wrong — Watsa, Niangara, Poko, Makoro, Kamango, Rwanguba, Rutshuru,
+Nyiragongo and Kirotshe **have never reported a case**, they are entries on WHO's two-week *invasion-risk
+forecast*, and only **Dungu** converted; the Africa CDC "30–40%" figure is a **press-briefing quote**, not a
+publication; the community-death shares are **68.0% / 61.3%**, not 68.3% / 60.3%; the health-worker CFR is
+**23.3%** (47/202), not 28.1%; and the **late-reporting deliverable was mis-specified in every previous run**
+(the permanent undercount was folded into it, and `trunc[0]` was read off the 7-day share where a cohort
+average was needed).
 
 ⏳ **The 2026-09-22 anchor carries one imputed day**, and for the same reason as last week: INSP SitRep
 N-0129 (Sunday 20 Sep) does not exist — verified via the WordPress media API and 404-probes of the filename
@@ -145,6 +183,10 @@ figure is the corrected 563, not the 565 the 2026-08-25 run computed from an imp
 | 2026-08-30 (wk35) | **516** | — | 445 (+4) | 505 (+3) | 780 (+2) | **610** (+1) | — | — |
 | 2026-09-06 (wk36) | **586** | — | — | — | — | — | **498** (+1) | — |
 | 2026-09-13 (wk37) | **588** ⌛ | — | — | — | — | — | — | **594** (+1) |
+| 2026-09-20 (wk38) | **475** 🆕 | — | — | — | — | — | — | — |
+| 2026-09-27 (wk39) | **380** 🆕 | — | — | — | — | — | — | — |
+
+🆕 Week 38 is now OBSERVED at **475 / 222** (INSP N°0129 published 2026-09-22T22:18, after that run), not the 469 / 220 the 2026-09-22 run imputed — independently confirmed by WHO AFRO Weekly External Situation Report 19's own 7-day figures. Week 39 is **380 / 198** (six days observed, Sunday imputed). The **2026-09-22 run's `+1` scored 455 forecast against 380 realised = 0.835**, its first miss outside its own 50% band since 2026-08-18; its deaths `+1` scored 218 against 198 = 0.908, inside. Over nine resolved `+1` pairs the geometric mean of realised/forecast is **0.915** with a log-sd of **0.195**. The lesson the 2026-09-29 run draws is the mirror of the one drawn a week earlier: **damping a one-week-old turn was right; damping a two-week-old, two-province turn is not**, so the 70/30 blend is reversed from the no-change null toward continuation.
 
 At the one-week horizon (bold): 0.70×, 1.08×, 1.21×, 0.77×, 0.85×, 1.18×, **0.99×** realised/forecast —
 a **geometric-mean bias of 0.950** (log-sd 0.212). **The 2026-09-08 run is the best `+1` the series has

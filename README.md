@@ -8,15 +8,19 @@ spillover, present-state underreporting, and recent-week late reporting.
 
 - **Forecasts:** `forecasts/all/<category>/<forecast_date>_full.csv`
 - **Methods, evidence and limitations:** [`forecasts/all/METHODS.md`](forecasts/all/METHODS.md)
-- **Latest run (2026-09-29):** reasoning in
-  [`reasoning/2026-09-29_all-forecast-full.md`](reasoning/2026-09-29_all-forecast-full.md), code in
-  `reasoning/code/`. It emits **19 quantile columns** rather than five and drives all five
-  deliverables from one Monte-Carlo simulation, so it has its own build and validate scripts:
+- **Latest run (2026-10-06):** reasoning in
+  [`reasoning/2026-10-06_all-forecast-full.md`](reasoning/2026-10-06_all-forecast-full.md), code in
+  `reasoning/code/`. Like the 2026-09-29 run it emits **19 quantile columns** rather than five and
+  drives all five deliverables from one Monte-Carlo simulation, so it has its own build and
+  validate scripts:
 
   ```sh
-  python3 reasoning/code/run_2026_09_29.py        # build the five CSVs
-  python3 reasoning/code/validate_2026_09_29.py   # re-check every constraint
+  python3 reasoning/code/run_2026_10_06.py        # build the five CSVs
+  python3 reasoning/code/validate_2026_10_06.py   # re-check every constraint
   ```
+
+  Previous run: [`reasoning/2026-09-29_all-forecast-full.md`](reasoning/2026-09-29_all-forecast-full.md)
+  (`reasoning/code/run_2026_09_29.py`, `reasoning/code/validate_2026_09_29.py`).
 - **Generators:** `scripts/build_forecasts.py`, with each run's inputs and provenance in
   `scripts/runs/run_<YYYY_MM_DD>.py`
 - **Validator:** `scripts/validate_forecasts.py` — checks every structural and coherence

@@ -8,30 +8,40 @@ spillover, present-state underreporting, and recent-week late reporting.
 
 - **Forecasts:** `forecasts/all/<category>/<forecast_date>_full.csv`
 - **Methods, evidence and limitations:** [`forecasts/all/METHODS.md`](forecasts/all/METHODS.md)
-- **Latest run (2026-10-27):** reasoning in
-  [`reasoning/2026-10-27_all-forecast-full.md`](reasoning/2026-10-27_all-forecast-full.md), code in
-  `reasoning/code/`. Like the five runs before it, it emits **19 quantile columns** rather than
+- **Latest run (2026-11-03):** reasoning in
+  [`reasoning/2026-11-03_all-forecast-full.md`](reasoning/2026-11-03_all-forecast-full.md), code in
+  `reasoning/code/`. Like the six runs before it, it emits **19 quantile columns** rather than
   five and drives four of the five deliverables from one Monte-Carlo simulation, so it has its own
   build and validate scripts:
 
   ```sh
-  python3 reasoning/code/run_2026_10_27.py        # build the five CSVs
-  python3 reasoning/code/validate_2026_10_27.py   # re-check every constraint
+  python3 reasoning/code/run_2026_11_03.py        # build the five CSVs
+  python3 reasoning/code/validate_2026_11_03.py   # re-check every constraint
   ```
 
-  **The week convention changes this run, from Monday–Sunday to Sunday–Saturday, and the anchor
-  from Sunday to Saturday** — INSP's own epi-week convention — so that nothing has to be imputed:
-  the Sunday 25 October report does not exist at the cutoff, and the two previous runs that met
-  this situation imputed the missing Sunday and both understated the week.
+  Anchor 2026-10-31: **10,467 confirmed cases / 5,103 confirmed deaths** (INSP SitRep N°170,
+  published 1 November), with **all seven days of the anchor week observed and nothing imputed**.
+  The anchor week is **503 cases / 262 deaths** — cases flat for a second week (509 → 503) and
+  deaths back from a spike (280 → 262). The previous run forecast 504 and 267, **its most accurate
+  call of the series**.
 
-  Anchor 2026-10-24: **9,964 confirmed cases / 4,841 confirmed deaths** (INSP SitRep N°163), with
-  **no day imputed**. The anchor week is **509 cases / 280 deaths** — the largest on both metrics
-  since 12 September, with deaths up **24.4 %**. WHO's Weekly External Situation Report 23 reports
-  *"renewed intensification of transmission"* and its 21-day comparison flipped from −18.4 % to
-  **+10.4 %**, while the epiforecasts model's R_T crossed one to **1.08**. The central path is
-  therefore flat (506 cases / 267 deaths at +1) rather than declining.
+  The week's substance is geographic and operational rather than in the total. **Nord-Kivu has
+  caught Ituri** (228 against 233 new cases) with **Beni alone taking 117 cases and 70 deaths, up
+  46 %**; the Beni–Butembo–Kasindi corridor toward Uganda carried 41 % of the national week;
+  **Kisangani grew 26 %**; and Nord-Ubangi doubled by opening a **new health zone, Yakoma, on the
+  Ubangi facing CAR**. Meanwhile the machinery producing the count degraded: laboratory throughput
+  fell 12.6 % on printed reagent stock-outs at the Beni and Kisangani laboratories, a treatment
+  centre was burned at Bafwasende, and a health-worker strike ran in two provinces. The central
+  path is therefore flat with a slight downward tilt (496 cases / 256 deaths at +1), ascertainment
+  is shaded **down**, and the case reporting delay is **slowed** against a published model whose
+  data cut predates all of it.
 
-  Previous runs: [`reasoning/2026-10-20_all-forecast-full.md`](reasoning/2026-10-20_all-forecast-full.md)
+  Two structural changes: the single eight-week trend candidate becomes the **three nested windows
+  (4, 6, 8 weeks) that already define `G_NOW`**, because they now disagree by sign; and the WHO
+  21-day candidate is **dropped**, because WHO published no new report in the window.
+
+  Previous runs: [`reasoning/2026-10-27_all-forecast-full.md`](reasoning/2026-10-27_all-forecast-full.md)
+  (`run_2026_10_27.py`), [`reasoning/2026-10-20_all-forecast-full.md`](reasoning/2026-10-20_all-forecast-full.md)
   (`run_2026_10_20.py`), [`reasoning/2026-10-13_all-forecast-full.md`](reasoning/2026-10-13_all-forecast-full.md)
   (`run_2026_10_13.py`), [`reasoning/2026-10-06_all-forecast-full.md`](reasoning/2026-10-06_all-forecast-full.md)
   (`run_2026_10_06.py`) and

@@ -8,7 +8,12 @@ reasoning, the limitations, and a corrections register against the previous run.
 
 | Run | Anchor | Methods | Affected set | DRC anchor (cases / deaths) |
 |---|---|---|---|---|
-| **2026-09-29** | 2026-09-27 | [`reasoning/2026-09-29_all-forecast-full.md`](../../reasoning/2026-09-29_all-forecast-full.md) | DRC only | 8,113 / 3,930 ⏳ |
+| **2026-11-03** | 2026-10-31 | [`reasoning/2026-11-03_all-forecast-full.md`](../../reasoning/2026-11-03_all-forecast-full.md) | DRC only | **10,467 / 5,103** ✔ |
+| 2026-10-27 | 2026-10-24 | [`reasoning/2026-10-27_all-forecast-full.md`](../../reasoning/2026-10-27_all-forecast-full.md) | DRC only | 9,964 / 4,841 ✔ |
+| 2026-10-20 | 2026-10-18 | [`reasoning/2026-10-20_all-forecast-full.md`](../../reasoning/2026-10-20_all-forecast-full.md) | DRC only | 9,552 / 4,602 ⏳ |
+| 2026-10-13 | 2026-10-11 | [`reasoning/2026-10-13_all-forecast-full.md`](../../reasoning/2026-10-13_all-forecast-full.md) | DRC only | 9,031 / 4,368 ⏳ |
+| 2026-10-06 | 2026-10-04 | [`reasoning/2026-10-06_all-forecast-full.md`](../../reasoning/2026-10-06_all-forecast-full.md) | DRC only | 8,572 / 4,151 ⏳ |
+| 2026-09-29 | 2026-09-27 | [`reasoning/2026-09-29_all-forecast-full.md`](../../reasoning/2026-09-29_all-forecast-full.md) | DRC only | 8,113 / 3,930 ⏳ |
 | 2026-09-22 | 2026-09-20 | [methods/2026-09-22.md](methods/2026-09-22.md) | DRC only | 7,727 / 3,730 ⏳ |
 | 2026-09-15 | 2026-09-13 | [methods/2026-09-15.md](methods/2026-09-15.md) | DRC only ✦ | ~~7,274 / 3,520~~ → **7,258 / 3,510** ⌛ |
 | 2026-09-08 | 2026-09-06 | [methods/2026-09-08.md](methods/2026-09-08.md) | DRC only | 6,686 / 3,226 ✔✔ |
@@ -28,6 +33,18 @@ rather than by `scripts/build_forecasts.py`; the nine earlier runs are untouched
 turning-point regimes are the Numbers distribution re-read path by path, and the spillover hazards run on
 the same simulated case paths, so `ANY_NEIGHBOUR` carries a real dependence structure instead of an
 independence product. (3) `country` is `DRC` rather than the full country name, per the specification.
+
+⏳ The 2026-10-06, 2026-10-13 and 2026-10-20 runs each carry at least one imputed day, because the
+weekend SitReps were unavailable at their cutoffs — two of seven days in the 2026-10-06 run, one in
+each of the other two. The 2026-10-27 run established that **both of the
+imputations it could score were too low** — the 2026-10-13 run's by 7.6 % and the 2026-10-20 run's
+by about 8 %.
+
+✔ **The 2026-10-27 and 2026-11-03 anchors carry no imputed day.** From the 2026-10-27 run onward the
+week convention is **Sunday–Saturday with a Saturday anchor** — INSP's own epi-week convention, as
+its SE bulletins use — rather than Monday–Sunday with a Sunday anchor, because the Sunday SitRep is
+routinely unavailable at the cutoff and the two runs that imputed it both understated the week. The
+2026-11-03 run's anchor week, 25–31 October, is observed on all seven days.
 
 ⏳ **The 2026-09-29 anchor carries one imputed day** — Sunday 27 Sep, INSP SitRep N°136, not published as of
 the forecast date (verified via the WordPress media and posts APIs and nine 404-probes; the newest content of

@@ -8,60 +8,59 @@ spillover, present-state underreporting, and recent-week late reporting.
 
 - **Forecasts:** `forecasts/all/<category>/<forecast_date>_full.csv`
 - **Methods, evidence and limitations:** [`forecasts/all/METHODS.md`](forecasts/all/METHODS.md)
-- **Latest run (2026-11-24):** reasoning in
-  [`reasoning/2026-11-24_all-forecast-full.md`](reasoning/2026-11-24_all-forecast-full.md), code in
-  `reasoning/code/`. Like the nine runs before it, it emits **19 quantile columns** rather than
+- **Latest run (2026-12-01):** reasoning in
+  [`reasoning/2026-12-01_all-forecast-full.md`](reasoning/2026-12-01_all-forecast-full.md), code in
+  `reasoning/code/`. Like the ten runs before it, it emits **19 quantile columns** rather than
   five and drives four of the five deliverables from one Monte-Carlo simulation, so it has its own
   build and validate scripts:
 
   ```sh
-  python3 reasoning/code/run_2026_11_24.py        # build the five CSVs
-  python3 reasoning/code/validate_2026_11_24.py   # re-check every constraint
+  python3 reasoning/code/run_2026_12_01.py        # build the five CSVs
+  python3 reasoning/code/validate_2026_12_01.py   # re-check every constraint
   ```
 
-  **The week convention changed this run, and the source forced it.** SitRep **N°191, the
-  Saturday 21 November report, does not exist** — the daily chain stops at N°190 (data of Friday
-  20 November). insp.cd is live and still publishing, so the gap is real. Rather than accept a
-  six-day anchor week, this run moves the whole grid to **Saturday→Friday weeks** and
-  re-collects twelve weeks of history from individual Friday SitReps. Anchor 2026-11-20:
-  **11,762 confirmed cases / 5,775 confirmed deaths** (SitRep N°190, published
-  21 November), corroborated by UN News, US CDC and epiforecasts' `as_of` on 23 November. The
-  anchor week is the fully observed seven days 14–20 November: **446 cases / 243 deaths**.
-  Nothing is imputed in the anchor. The grid shift also aligns the run exactly with
-  epiforecasts' newest build, which cuts at 20 November and forecasts weeks ending 27 November,
-  4, 11 and 18 December.
+  **SitRep N°191 exists after all, and the decline last run read was not there.** Last run could
+  not find the Saturday 21 November report and moved the whole grid to Saturday→Friday weeks
+  rather than accept a six-day anchor. N°191 was uploaded at **2026-11-24T23:01:52**, hours after
+  that run was built, and N°192–N°199 followed. **The Sunday–Saturday grid is restored.** Anchor
+  2026-11-28: **12,318 confirmed cases / 6,056 confirmed deaths** (SitRep N°198, published
+  29 November), corroborated by the US CDC summary of 30 November at 27-November data (12,254 /
+  6,025 = N°197 exactly). The anchor week 22–28 November is **497 cases / 246 deaths**, every one
+  of the seven daily transitions matching its report's own stated 24h count, with no defect.
 
-  Three things define the run. **The week ended with a positivity collapse that may or may not be
-  real** — 13.4 % over the first four days against **7.4 % over the last three at a higher daily
-  sample volume**, with 43 and 39 cases on 19–20 November. **The geography inverted and harder**:
-  Nord-Kivu overtook Ituri in weekly incidence for the first time (+195 against +170) and the
-  Uganda-facing Kasindi corridor rebounded from 33.1 % to **48.7 %** of national cases, undoing
-  last run's 19 % cut to Uganda in a single week. **And the reporting system is failing at four
-  points at once** — a hardened *grève sèche* in Butembo, Katwa and Musienene since 16 November,
-  a providers' strike at Tchomia, a Bas-Uélé dry strike that stopped a corpse being swabbed, and
-  combat from 21 November that trapped an Ituri response team in a maternity ward for over
-  24 hours and halted contact tracing there.
+  **Last run forecast that week to fall and it rose 12 %.** Two forecasts become scoreable at
+  once: the 2026-11-17 run's +1 (458 forecast, 445 observed, PIT 0.446) and +2 (458 against 497),
+  and the 2026-11-24 run's +1 (438 against 492, PIT 0.710). The calibration record stands at
+  **eighteen +1 pairs, geometric mean 0.9902, log-sd 0.1818** against the model's implied 0.2039.
+  Of last run's nine candidates the **published epiforecasts model was the best** (504 against
+  492, −2.4 %) and the four-week trend the worst (402, +22 %); the weights move accordingly
+  (published 0.07 → 0.12, hub 0.13 → 0.11, trend windows tilted 0.08/0.09/0.10).
 
-  All three case trend windows are negative for the first time (−6.25 %, −2.54 %, −0.67 %/wk), so
-  the **+1 central path sits below the anchor week for the first time in the series** (438 cases,
-  234 deaths). Deaths have not followed: the eight-week death slope is still positive.
+  Three things define the run. **The trend reversed on both grids**: all three case windows were
+  negative last week, two of three are positive now (+2.54 %, −1.37 %, +0.20 %), and the
+  Saturday→Friday grid reads the same way, so it is the data and not the grid. **The surveillance
+  signal inverted too** — samples fell 18.4 % while positivity rose 10.20 % → 13.96 %: more cases
+  found on fewer tests. **And a new health zone opened toward Rwanda** — Kibirizi, in Rutshuru
+  territory ~70 km north of Goma, the 69th of 178 and the first southward extension of this
+  epidemic.
 
-  Two external inputs are genuinely new. The hub's eight dated `target-data` versions give a
-  **directly observed backfill curve** — only ~24 % of an onset week is visible at week's end,
-  ~71 % at +1, ~91 % at +2 — which shows last run's delay profile was too fast from +1 onward and
-  materially slows this one. And the **Africa CDC Six-Month Report (20 November) finds that only
-  11 % of confirmed cases arose from existing contact lists**, which trims the case reporting rate
-  to 0.405. The death reporting rate is cut to 0.585, a fifth consecutive narrowing of the
-  deaths/cases ratio (now 1.444), made to close the disclosed true-CFR incoherence — which
-  narrows but still does not close.
+  Two primary inputs are genuinely new. INSP's **SE46 bulletin carries an EpiDynamics Rt panel**
+  — the only Rt in any official document anywhere in this outbreak — reading **1.096
+  case-weighted** at 21 November, and the same table gives a direct right-truncation measurement
+  (76 observed against 268 delay-corrected = 28.4 % visible at week's end). And the **US CDC CFA
+  technical brief** (18 November, updated 24 November) publishes the first formal posterior on
+  detection for this outbreak, putting the median in the **20–30 %** band — against epiforecasts'
+  0.51–0.62, a disagreement of nearly a factor of two that the case reporting rate (0.405 → 0.390)
+  now sits between.
 
-  Two corrections to last run are recorded: the published model's R_T did **not** cross below one
-  (the sequence across four cuts is 0.978 → 0.997 → 1.006/1.020 → 0.961, noise around the
-  threshold), and the hub round described last week had eleven models with an ensemble median of
-  440, not nine with 434. `plateau` prints a non-zero value (0.02) for the first time in three
-  runs, in a single cell, and the reason is derived.
+  `G_LONG` is cut from −0.025 to −0.012 and the surveillance drag from 1.5 % to 1.0 % — not to
+  zero, because the strikes have been replaced by armed-conflict access loss (WHO withdrew its
+  team from Mongbwalu, seven of seventeen Mambasa-Centre health centres closed, Bafwasende still
+  suspended). `plateau` prints 0.00 everywhere, derived: when the current trend is flat, a flat
+  outcome is continuation.
 
-  Previous runs: [`reasoning/2026-11-17_all-forecast-full.md`](reasoning/2026-11-17_all-forecast-full.md)
+  Previous runs: [`reasoning/2026-11-24_all-forecast-full.md`](reasoning/2026-11-24_all-forecast-full.md)
+  (`run_2026_11_24.py`), [`reasoning/2026-11-17_all-forecast-full.md`](reasoning/2026-11-17_all-forecast-full.md)
   (`run_2026_11_17.py`), [`reasoning/2026-11-10_all-forecast-full.md`](reasoning/2026-11-10_all-forecast-full.md)
   (`run_2026_11_10.py`), [`reasoning/2026-11-03_all-forecast-full.md`](reasoning/2026-11-03_all-forecast-full.md)
   (`run_2026_11_03.py`), [`reasoning/2026-10-27_all-forecast-full.md`](reasoning/2026-10-27_all-forecast-full.md)

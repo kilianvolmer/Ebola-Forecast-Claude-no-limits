@@ -8,58 +8,65 @@ spillover, present-state underreporting, and recent-week late reporting.
 
 - **Forecasts:** `forecasts/all/<category>/<forecast_date>_full.csv`
 - **Methods, evidence and limitations:** [`forecasts/all/METHODS.md`](forecasts/all/METHODS.md)
-- **Latest run (2026-12-01):** reasoning in
-  [`reasoning/2026-12-01_all-forecast-full.md`](reasoning/2026-12-01_all-forecast-full.md), code in
-  `reasoning/code/`. Like the ten runs before it, it emits **19 quantile columns** rather than
+- **Latest run (2026-12-08):** reasoning in
+  [`reasoning/2026-12-08_all-forecast-full.md`](reasoning/2026-12-08_all-forecast-full.md), code in
+  `reasoning/code/`. Like the eleven runs before it, it emits **19 quantile columns** rather than
   five and drives four of the five deliverables from one Monte-Carlo simulation, so it has its own
   build and validate scripts:
 
   ```sh
-  python3 reasoning/code/run_2026_12_01.py        # build the five CSVs
-  python3 reasoning/code/validate_2026_12_01.py   # re-check every constraint
+  python3 reasoning/code/run_2026_12_08.py        # build the five CSVs
+  python3 reasoning/code/validate_2026_12_08.py   # re-check every constraint
   ```
 
-  **SitRep N°191 exists after all, and the decline last run read was not there.** Last run could
-  not find the Saturday 21 November report and moved the whole grid to Saturday→Friday weeks
-  rather than accept a six-day anchor. N°191 was uploaded at **2026-11-24T23:01:52**, hours after
-  that run was built, and N°192–N°199 followed. **The Sunday–Saturday grid is restored.** Anchor
-  2026-11-28: **12,318 confirmed cases / 6,056 confirmed deaths** (SitRep N°198, published
-  29 November), corroborated by the US CDC summary of 30 November at 27-November data (12,254 /
-  6,025 = N°197 exactly). The anchor week 22–28 November is **497 cases / 246 deaths**, every one
-  of the seven daily transitions matching its report's own stated 24h count, with no defect.
+  Anchor **Saturday 5 December 2026: 12,758 confirmed cases / 6,332 confirmed deaths** (INSP
+  SitRep N°205, data of 5 December, published 6 December, uploaded 2026-12-07T08:56:21),
+  corroborated exactly by the US CDC summary of 7 December. The anchor week is **440 cases /
+  276 deaths**, every one of the seven daily transitions matching its report's own stated 24h
+  count, with no defect.
 
-  **Last run forecast that week to fall and it rose 12 %.** Two forecasts become scoreable at
-  once: the 2026-11-17 run's +1 (458 forecast, 445 observed, PIT 0.446) and +2 (458 against 497),
-  and the 2026-11-24 run's +1 (438 against 492, PIT 0.710). The calibration record stands at
-  **eighteen +1 pairs, geometric mean 0.9902, log-sd 0.1818** against the model's implied 0.2039.
-  Of last run's nine candidates the **published epiforecasts model was the best** (504 against
-  492, −2.4 %) and the four-week trend the worst (402, +22 %); the weights move accordingly
-  (published 0.07 → 0.12, hub 0.13 → 0.11, trend windows tilted 0.08/0.09/0.10).
+  **Cases fell 11.5 % and deaths rose 12.2 % in the same week** — the widest divergence between the
+  two metrics this series has recorded — and the reason is geographic. **Nord-Kivu has taken the
+  epidemic over from Ituri**: 253 of the 440 cases (57.5 %) and 168 of the 276 deaths (60.9 %), with
+  **Beni alone producing 123 cases and 101 deaths**, a one-week reported death-to-case ratio of
+  0.82. Nord-Kivu's cumulative case-fatality is 56.8 % against Ituri's 47.4 %, so the transfer of
+  the centre of mass raises reported deaths per reported case mechanically — but both provinces'
+  ratios rose on their own too. **No new health zone was touched on any of the seven days**, and
+  every border except Uganda's went quieter.
 
-  Three things define the run. **The trend reversed on both grids**: all three case windows were
-  negative last week, two of three are positive now (+2.54 %, −1.37 %, +0.20 %), and the
-  Saturday→Friday grid reads the same way, so it is the data and not the grid. **The surveillance
-  signal inverted too** — samples fell 18.4 % while positivity rose 10.20 % → 13.96 %: more cases
-  found on fewer tests. **And a new health zone opened toward Rwanda** — Kibirizi, in Rutshuru
-  territory ~70 km north of Goma, the 69th of 178 and the first southward extension of this
-  epidemic.
+  Three published forecasts become scoreable at once — the 2026-12-01 +1 (482 against 440), the
+  2026-11-24 +2 (430 against 414) and the 2026-11-17 +3 (455 against 440, whose **+3 cumulative
+  case median missed by four cases in 12,758 at twenty-one days**). All three were a little high on
+  cases and **all three were ~14 % low on deaths**, so +1 death calibration is now tracked
+  separately (1.000, 1.068, 1.140, monotone upward). The case record stands at **nineteen +1 pairs,
+  geometric mean 0.9860, log-sd 0.1777**.
 
-  Two primary inputs are genuinely new. INSP's **SE46 bulletin carries an EpiDynamics Rt panel**
-  — the only Rt in any official document anywhere in this outbreak — reading **1.096
-  case-weighted** at 21 November, and the same table gives a direct right-truncation measurement
-  (76 observed against 268 delay-corrected = 28.4 % visible at week's end). And the **US CDC CFA
-  technical brief** (18 November, updated 24 November) publishes the first formal posterior on
-  detection for this outbreak, putting the median in the **20–30 %** band — against epiforecasts'
-  0.51–0.62, a disagreement of nearly a factor of two that the case reporting rate (0.405 → 0.390)
-  now sits between.
+  **`PHI` is cut from 0.75 to 0.40 — the structural change of this run, and a measurement.** PHI's
+  empirical analogue is the lag-1 autocorrelation of weekly log growth, which on this series is
+  **negative** (cases −0.256 over all 13 steps, −0.202 over the last 8; deaths −0.123 and −0.211).
+  A high week is followed by a low week, and PHI = 0.75 said the opposite: it would have turned this
+  run's +2.95 % bounce into a *rising* four-week path, contradicting the file's own trend reading
+  and both external models. `SHADE_SURVEILLANCE` goes the other way for the first time in three
+  runs, 0.990 → 0.975, on the WHO DG's **6 December** statement that fighting is "actively derailing
+  the Ebola response" and containment may become "nearly impossible" — two WHO supply drivers
+  killed, 31 staff evacuated from seven Ituri health zones, 114,000 newly displaced.
 
-  `G_LONG` is cut from −0.025 to −0.012 and the surveillance drag from 1.5 % to 1.0 % — not to
-  zero, because the strikes have been replaced by armed-conflict access loss (WHO withdrew its
-  team from Mongbwalu, seven of seventeen Mambasa-Centre health centres closed, Bafwasende still
-  suspended). `plateau` prints 0.00 everywhere, derived: when the current trend is flat, a flat
-  outcome is continuation.
+  **A new parameter, `HOLIDAY_SHADE`, appears for the first time**: the +3 week is 20–26 December
+  and the +4 week is 27 December – 2 January. Its size is derived from this series' own Sunday
+  effect (a Sunday runs at 0.82 of a normal day, so one extra holiday costs 2.6 % of a week), and it
+  is labelled plainly as the least-evidenced number in the file, because **no source anywhere states
+  whether INSP will slow over Christmas**. It was added to `bdbv_model.py` backward-compatibly, and
+  that was verified by re-running `run_2026_12_01.py` bit-for-bit against its committed CSVs.
 
-  Previous runs: [`reasoning/2026-11-24_all-forecast-full.md`](reasoning/2026-11-24_all-forecast-full.md)
+  Three genuinely new primary inputs: epiforecasts' **`results-3622`** build (data cut 4 December,
+  R_T **1.0484** with P(R_t>1) = 0.60, up for a third build, and a published onset-to-report delay
+  that this run reproduces to within 6 %); the hub's **tenth target-data vintage**, which put +213
+  into a single onset week and made 77 % of its weekly data growth pure backfill; and the
+  **_Nature Health_ importation paper of 1 December**, the peer-reviewed version of the preprint
+  five previous runs cited.
+
+  Previous runs: [`reasoning/2026-12-01_all-forecast-full.md`](reasoning/2026-12-01_all-forecast-full.md)
+  (`run_2026_12_01.py`), [`reasoning/2026-11-24_all-forecast-full.md`](reasoning/2026-11-24_all-forecast-full.md)
   (`run_2026_11_24.py`), [`reasoning/2026-11-17_all-forecast-full.md`](reasoning/2026-11-17_all-forecast-full.md)
   (`run_2026_11_17.py`), [`reasoning/2026-11-10_all-forecast-full.md`](reasoning/2026-11-10_all-forecast-full.md)
   (`run_2026_11_10.py`), [`reasoning/2026-11-03_all-forecast-full.md`](reasoning/2026-11-03_all-forecast-full.md)

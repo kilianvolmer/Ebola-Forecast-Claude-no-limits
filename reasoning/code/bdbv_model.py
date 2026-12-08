@@ -153,6 +153,14 @@ class Simulation:
         self.drift = []      # per path: the persistent drift d
 
         c0, d0 = p["anchor_week_cases"], p["anchor_week_deaths"]
+        # OPTIONAL, ADDED 2026-12-08 AND BACKWARD-COMPATIBLE BY CONSTRUCTION.
+        # A per-horizon multiplier on the REPORTED count only, for calendar
+        # effects on reporting (public holidays) that do not change the latent
+        # epidemic.  Defaults are all 1.0 with zero spread, and the random
+        # stream is only touched when a spread is non-zero, so every run written
+        # before this parameter existed reproduces bit-for-bit.
+        hol = p.get("HOLIDAY_SHADE", [1.0] * len(HORIZONS))
+        hol_sd = p.get("HOLIDAY_SHADE_SD", [0.0] * len(HORIZONS))
         for _ in range(n_paths):
             d = rand_normal(rng, p["MU_DRIFT"], p["TAU_DRIFT"])
             self.drift.append(d)
@@ -162,8 +170,13 @@ class Simulation:
             for k in HORIZONS:
                 g = p["G_LONG"] + (d - p["G_LONG"]) * (p["PHI"] ** (k - 1))
                 lvl = lvl * math.exp(g + rand_normal(rng, 0.0, p["SIGMA_LEVEL"]))
-                lat.append(lvl)
-                cs.append(rand_negbin(rng, lvl, p["NB_SIZE_CASES"]))
+                s = hol[k - 1]
+                if hol_sd[k - 1] > 0.0:
+                    s = s * math.exp(rand_normal(rng, 0.0, hol_sd[k - 1]))
+                # `lat` carries the REPORTING-ADJUSTED level, because deaths are
+                # reported through the same calendar as cases.
+                lat.append(lvl * s)
+                cs.append(rand_negbin(rng, lvl * s, p["NB_SIZE_CASES"]))
             self.cases.append(cs)
 
             # deaths, tied to cases through the REPORTED death-to-case ratio

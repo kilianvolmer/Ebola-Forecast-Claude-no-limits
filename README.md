@@ -1,4 +1,12 @@
-# Ebola-Forecast-Claude-no-limits
+# Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic
+
+This repository contains the forecasts generated using Claude in the *Do-it-all* configuration. For more details, see 
+the corresponding publication. 
+
+**Forecasts and estimates contained in this repository are experimental and not designed to inform outbreak response. They should be treated with caution**
+
+
+## Ebola-Forecast-Claude-no-limits
 
 Claude predictions for ebola case numbers based on all self collected data without restrictions
 
